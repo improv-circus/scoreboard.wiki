@@ -1,0 +1,1 @@
+If you’re interested in helping out with app development to add features or fix issues, please contact [dan.drew@hotmail.com](mailto:dan.drew@hotmail.com?subject=Scoreboard%20Code%20Access) for access and include your Github account name.
