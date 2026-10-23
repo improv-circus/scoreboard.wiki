@@ -49,24 +49,31 @@ The Scoreboard can also be installed as an app by all supported browsers. This a
 Screenshots shown are for Chrome/Edge. Other browsers may be slightly different. 
 
 Use the browser menu to install the web page as an app
-
+[TODO]
 Confirm the install
-
+[TODO]
 Your browser may provide additional options after installing.
-
+[TODO]
 Example of app icon in the Windows taskbar.
+[TODO]
 
 # Setting Up the Match
 After the app is started, you will want to get ready for the match.
-Choose a Profile
-When the app starts, it will open to the Settings tab. You can use the top button to select a saved profile such as “ComedySportz” or “Minor League”.
-If needed, you can also customize team names and rounds.
 
-# Guessing Games
+## Choose a Profile
+When the app starts, it will open to the Settings tab. You can use the top button to select a saved profile such as “ComedySportz” or “Minor League”.
+
+If needed, you can also customize team names and rounds.
+[TODO]
+
+## Guessing Games
 If you will be playing guessing games, it is recommended that you pre-select the first such game so the guess entry screen is ready to go during the match.
+
 See Guessing Games below for details.
 
-# Slate/Logo View
+## Slate/Logo View
 When a game is in-progress, click the “Show Slate” button in the View menu.
+[TODO]
 
 This will display a dimmed view of the profile logo on the TV view.
+[TODO]
